@@ -5,6 +5,12 @@
 			"style": {
 				"navigationBarTitleText": "uni-app"
 			}
+		}, 
+		{
+			"path": "pages/watermark/index",
+			"style": {
+				"navigationBarTitleText": "watermark"
+			}
 		}
 	],
 	"globalStyle": {
